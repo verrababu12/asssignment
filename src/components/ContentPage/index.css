@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.upper-part {
+  display: flex;
+  flex-direction: row;
+}
+.images-container {
+  display: flex;
+  flex-direction: row;
+  margin-top: 50px;
+}
+.upper-part-images {
+  margin: 25px;
+  padding: 10px;
+}
+
+.bottles {
+  width: 100px;
+  height: 100px;
+}
+.lower-bottle-images {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.like-small-images {
+  height: 120px;
+  width: 120px;
+}
+.background-image {
+  background-image: url("https://res.cloudinary.com/daehuqvdc/image/upload/v1756606222/c7bd40052191c1ff13f591e4bee37222f09c7176_wwjvqs.png");
+  width: 585px;
+  height: 585px;
+  background-size: cover;
+}
+.bundle-images {
+  height: 100px;
+  width: 100px;
+}
+.bundle-background {
+  display: flex;
+  flex-direction: row;
+}
+.product-info {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  color: #313131;
+}
+
+/* Rewards Section */
+.rewards {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.rewards .logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+}
+
+.reward-text {
+  font-size: 14px;
+}
+
+.reward-points {
+  background: #fff;
+  border-radius: 50%;
+  padding: 5px 10px;
+  color: #f39c12;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.signup-link {
+  margin-left: auto;
+  font-size: 14px;
+  color: #313131;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Delivery Section */
+.delivery {
+  margin: 20px 0;
+  border-top: 1px solid #313131;
+  padding-top: 10px;
+}
+
+.delivery-title {
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.delivery-text,
+.delivery-date {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Afterpay Section */
+.afterpay {
+  margin: 20px 0;
+  border-top: 1px solid #313131;
+  padding-top: 10px;
+}
+
+.afterpay-title {
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.afterpay-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.afterpay-logo {
+  width: 90px;
+}
+
+/* UMF Scale Section */
+.umf-scale {
+  margin: 20px 0;
+  border-top: 1px solid #313131;
+  padding-top: 10px;
+}
+
+.section-title {
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.umf-options {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.umf-button {
+  padding: 5px 10px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.umf-button.active {
+  color: #830065;
+  border-bottom: 3px solid #830065;
+}
+
+/* Taste Profile Section */
+.taste-profile {
+  margin: 20px 0;
+  border-top: 1px solid #313131;
+  padding-top: 10px;
+}
+
+.taste-options {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.clean-intense,
+.bold-intense {
+  font-size: 14px;
+}
+.dollar {
+  background: #26a345;
+}
+
+.monica-part {
+  margin-bottom: 50px;
+}
+.monica-sub-part {
+  margin: 30px;
+  padding: 10px;
+}
